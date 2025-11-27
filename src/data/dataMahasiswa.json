@@ -1,0 +1,32 @@
+{
+"nama": "Lullafayza Annurindriya Hidayat",
+"nim": "L200230152",
+"prodi": "Teknik Informatika",
+"angkatan": 2023,
+"email":"L200230152@student.ums.ac.id",
+"telepon": "0822-4192-0256",
+"alamat": "Wonogiri, Jawa Tengah",
+"foto": "/profile.jpg",
+"profil_singkat": "Mahasiswi Teknik Informatika yang antusias terhadap pengembangan web dan UI/UX. Mencari pengalaman magang di industri perangkat lunak.",
+"skills": [
+{"nama": "HTML", "level": "Advanced"},
+{"nama": "CSS", "level": "Advanced"},
+{"nama": "JavaScript", "level": "Advanced"},
+{"nama": "React", "level": "Advanced"},
+{"nama": "Git", "level": "Advanced"}
+],
+"experiences": [
+{
+"posisi": "Project Bookshelf Mata Kuliah Praktikum Pemrograman web",
+"instansi": "Proyek Mahasiswa",
+"durasi": "Juni 2025",
+"deskripsi": "Membuat website sistem manajemen buku."
+},
+{
+"posisi": "Project Remastering",
+"instansi": "Proyek Mahasiswa",
+"durasi": "April 2025",
+"deskripsi": "Memodifikasi distribusi Linux (distro) yang sudah ada menjadi versi baru yang lebih sesuai kebutuhan pengguna."
+}
+]
+}
